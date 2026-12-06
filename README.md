@@ -1,114 +1,90 @@
+
 # 👋 Hola, soy Miguel Ángel Moza
 
-Backend Developer especializado en **integraciones de APIs, sistemas distribuidos y arquitecturas escalables**.
+### Full Stack Developer · PHP Backend Specialist
 
-Actualmente trabajo en entornos SaaS de alto volumen, gestionando sistemas que procesan **millones de reservas al año**, diseñando soluciones robustas, mantenibles y preparadas para crecer.
+Desarrollador **Full Stack con más de 4 años de experiencia**, especializado en backend con **PHP y su ecosistema**, trabajando principalmente con **Laravel y Symfony**.
+
+Desarrollo aplicaciones web y soluciones SaaS de principio a fin, combinando experiencia backend con tecnologías frontend. Mi principal área de interés es el diseño de sistemas robustos y mantenibles: integraciones con APIs, arquitectura de software, procesamiento asíncrono y sistemas preparados para escalar.
+
+He trabajado con plataformas de alto volumen que procesan **millones de reservas al año**, participando en el desarrollo de funcionalidades e integraciones críticas para el negocio.
 
 ---
 
 ## 🧠 Sobre mí
 
-* 💡 +3 años desarrollando backend en producción
-* 🔌 Especializado en integraciones con APIs externas (REST & SOAP)
-* ⚙️ Experiencia en sistemas críticos y procesamiento asíncrono
-* 🧱 Enfoque en arquitectura: **DDD · Hexagonal · Clean Code · SOLID**
-* 🚀 Orientado a construir sistemas escalables y evolutivos
+- 💻 **+4 años de experiencia** desarrollando aplicaciones web en producción.
+- 🔄 Perfil **Full Stack**, con foco y especialización en backend PHP.
+- 🧩 Trabajo principalmente con **Laravel y Symfony** y las herramientas de su ecosistema.
+- 🔌 Experiencia en integraciones con APIs externas (**REST y SOAP**).
+- ⚙️ Desarrollo de sistemas distribuidos, procesos asíncronos e integraciones complejas.
+- 🧱 Interés por la arquitectura de software: **DDD · Hexagonal · Clean Architecture · SOLID**.
+- 🚀 Enfoque en calidad de código, mantenibilidad, rendimiento y evolución del producto.
 
 ---
 
-## 🛠️ Stack principal
+## 🛠️ Stack tecnológico
 
-**Backend**
-
-* PHP 8+, Laravel, Symfony
-
-**Arquitectura**
-
-* DDD · Arquitectura Hexagonal · CQRS · Event-driven
-
-**Bases de datos**
-
-* MySQL (optimización avanzada), MongoDB
-
-**Infraestructura**
-
-* Docker · AWS (S3, EC2) · CI/CD
-
-**Testing**
-
-* PHPUnit · TDD
+| Área | Tecnologías |
+|---|---|
+| **Backend** | PHP 8+, Laravel, Symfony |
+| **Frontend** | JavaScript, TypeScript, React, Angular, Astro |
+| **Arquitectura** | DDD, Arquitectura Hexagonal, Clean Architecture, CQRS, Event-driven |
+| **Bases de datos** | MySQL, MongoDB |
+| **Infraestructura** | Docker, AWS (S3, EC2), CI/CD |
+| **Testing** | PHPUnit, TDD |
 
 ---
 
-## 🔗 Repositorios públicos
+## 🔗 Proyectos y repositorios
 
-### 🔧 Backend & Arquitectura
-
-| Proyecto | Descripción | Lenguaje | ⭐ |
-|----------|-------------|----------|-----|
-| [`reservations`](https://github.com/MMoza/reservations) | Sistema de reservas escalable con arquitectura DDD y procesamiento asíncrono | PHP | 5 |
-| [`laravel-ddd`](https://github.com/MMoza/laravel-ddd) | Exploración de DDD en Laravel - patrones, estructuras y buenas prácticas | PHP | 1 |
-| [`SoapCurlClient`](https://github.com/MMoza/SoapCurlClient) | Cliente SOAP reutilizable y type-safe para integraciones SOAP | PHP | 4 |
-| [`benchmark-api`](https://github.com/MMoza/benchmark-api) | Herramienta de benchmarking para APIs - monitoreo de rendimiento y latencia | PHP | 0 |
-| [`antipatterns`](https://github.com/MMoza/antipatterns) | Colección de antipatrones comunes en backend con ejemplos y alternativas | PHP | 1 |
-| [`php-auth`](https://github.com/MMoza/auth-package) | Librería PHP de autenticación para aplicaciones que no quieren depender de un framework | PHP | 1 |
-
-### 🎮 Productos & Proyectos
-
-| Proyecto | Descripción | Lenguaje | ⭐ |
-|----------|-------------|----------|-----|
-| [`cycling-fantasy-game`](https://github.com/MMoza/cycling-fantasy-game) | Juego de predicciones compatible con la temporada UCI de ciclismo en ruta | Laravel & React | 1 |
-| [`pura-vida-web`](https://github.com/MMoza/pura-vida-web) | Sitio web para restaurante enfocado en conversión y experiencia de usuario | Astro | 1 |
-| [`ruben-carmona`](https://ruben-carmona.vercel.app) | Portfolio profesional de Rubén Carmona | Astro | 1 |
-| [`sara-galapero`](https://sara-galapero.vercel.app) | Portfolio profesional de Sara Galapero | Astro | 1 |
-| [`secrets-manager-starter`](https://github.com/MMoza/secrets-manager-starter) | Gestor personal de contraseñas, secrets y credenciales | Symfony & Angular | 1 |
-| [`drum-trainner`](https://drum-trainer-orpin.vercel.app/) | Gestor personal de contraseñas, secrets y credenciales | Laravel & React | 1 |
-
-
-### 📱 Portfolio
-
-| Proyecto | Descripción | Lenguaje | ⭐ |
-|----------|-------------|----------|-----|
-| [`backend-portfolio`](https://github.com/MMoza/backend-portfolio) | Portfolio profesional con showcase de proyectos y experiencia | Astro | 1 |
+| Proyecto | Categoría | Descripción | Tecnologías |
+|---|---|---|---|
+| [**reservations**](https://github.com/MMoza/reservations) | Backend & Arquitectura | Sistema de reservas escalable con arquitectura DDD y procesamiento asíncrono | PHP |
+| [**laravel-ddd**](https://github.com/MMoza/laravel-ddd) | Backend & Arquitectura | Exploración de DDD en Laravel: patrones, estructuras y buenas prácticas | PHP, Laravel |
+| [**SoapCurlClient**](https://github.com/MMoza/SoapCurlClient) | Backend & Arquitectura | Cliente SOAP reutilizable y type-safe para integraciones con servicios SOAP | PHP |
+| [**benchmark-api**](https://github.com/MMoza/benchmark-api) | Backend & Arquitectura | Herramienta de benchmarking para APIs: medición de rendimiento y latencia | PHP |
+| [**antipatterns**](https://github.com/MMoza/antipatterns) | Backend & Arquitectura | Colección de antipatrones habituales en backend, con ejemplos y alternativas | PHP |
+| [**auth-package**](https://github.com/MMoza/auth-package) | Backend & Arquitectura | Librería de autenticación PHP agnóstica del framework | PHP |
+| [**Pedales**](https://github.com/MMoza/cycling-fantasy-game) | Producto | Juego de predicciones y fantasy cycling compatible con la temporada UCI de ciclismo en ruta | Laravel, React |
+| [**Pura Vida**](https://github.com/MMoza/pura-vida-web) | Producto | Web para restaurante, enfocada en conversión y experiencia de usuario | Astro |
+| [**Secrets Manager Starter**](https://github.com/MMoza/secrets-manager-starter) | Producto | Starter de un gestor personal de contraseñas, secretos y credenciales | Symfony, Angular |
+| [**Drum Trainer**](https://drum-trainer-orpin.vercel.app/) | Producto | Aplicación web personal para practicar batería | Laravel, React |
+| [**Portfolio de Rubén Carmona**](https://ruben-carmona.vercel.app) | Portfolio | Portfolio profesional | Astro |
+| [**Portfolio de Sara Galapero**](https://sara-galapero.vercel.app) | Portfolio | Portfolio profesional | Astro |
+| [**backend-portfolio**](https://github.com/MMoza/backend-portfolio) | Portfolio | Portfolio profesional con proyectos, experiencia y perfil técnico | Astro |
 
 ---
 
-## 🚀 Proyectos destacados
+## ⭐ Proyectos destacados
 
-### 🔵 Ingeniería backend
+### 🧱 Backend & arquitectura
 
-* 🔧 `reservations-architecture`
-  Exploración de arquitecturas backend para sistemas de reservas escalables (DDD, colas, eventos…)
+- **[reservations](https://github.com/MMoza/reservations)** — Exploración de arquitectura backend para sistemas de reservas escalables, aplicando DDD, colas y eventos.
+- **[auth-package](https://github.com/MMoza/auth-package)** — Librería de autenticación PHP independiente del framework, pensada para integrarse en diferentes aplicaciones.
 
-### 🟢 Productos web
+### 🚴 Productos web
 
-* 🌐 `pura-vida-web`
-  Web para restaurante enfocada en conversión y experiencia de usuario
-
-* 🏗️ `cycling-fantasy-game`
-  Juego real de Predicciones compatible con toda la temporada UCI de ciclismo en ruta
-
-* 📦 `php-auth`
-  Librería PHP de autenticación. Compatible con Laravel & Symfony
+- **[Pedales](https://cycling-fantasy-game-production.up.railway.app/)** — Aplicación de predicciones de ciclismo basada en el calendario UCI.
+- **[Pura Vida](https://github.com/MMoza/pura-vida-web)** — Sitio web para restaurante, con foco en conversión y experiencia de usuario.
+- **[Drum Trainer](https://drum-trainer-orpin.vercel.app/)** — Proyecto web desarrollado con Laravel y React.
 
 ---
 
-## 📈 Actualmente trabajando en
+## 🔭 Actualmente trabajando en
 
-* [`Pedales`](https://cycling-fantasy-game-production.up.railway.app/)
-* [`SocialDrum`](https://drum-trainer-orpin.vercel.app)
-* [`auth-package`](https://github.com/MMoza/auth-package)
+- **[Pedales](https://cycling-fantasy-game-production.up.railway.app/)** — Fantasy de Predicciones de ciclismo con toda la temporada UCI World Tour | 32 Usuarios activos durante la temporada 2026.
+- **[SocialDrum](https://drum-trainer-orpin.vercel.app/)** — Practica y aprende a tocar la batería.
+- **[php-auth](https://github.com/MMoza/auth-package)** — Librería de autenticación PHP reutilizable y agnóstica del framework.
 
 ---
 
 ## 📫 Contacto
 
-* 📧 [miguelangelmozabarquilla@gmail.com](mailto:miguelangelmozabarquilla@gmail.com)
-* 💼 LinkedIn: https://linkedin.com/in/mmoza
-* 🌐 Portfolio: https://mmoza.github.io/es
+- 📧 **Email:** [miguelangelmozabarquilla@gmail.com](mailto:miguelangelmozabarquilla@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/mmoza](https://linkedin.com/in/mmoza)
+- 🌐 **Portfolio:** [mmoza.github.io/es](https://mmoza.github.io/es)
+- 🐙 **GitHub:** [github.com/MMoza](https://github.com/MMoza)
 
 ---
 
-## ⚡ Filosofía
-
-> "El buen código funciona. El gran código escala, se mantiene y evoluciona."
